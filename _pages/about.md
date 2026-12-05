@@ -11,7 +11,7 @@ I am an M.Sc. student in Applied Mathematics and Data Science at the School of A
 
 I am a research assistant on the [Mosqlimate](https://mosqlimate.org) project, where I lead FGV EMAp's Epidematicos team forecasting dengue and chikungunya in Brazil. I also co-authored a tutorial on Bayesian dynamic borrowing built on the [hdbayes](https://journal.r-project.org/articles/RJ-2026-010/) R package.
 
-I earned my B.Sc. in Applied Mathematics at FGV EMAp (2021–2024) on an undergraduate scholarship. Through PICME, a national program for OBMEP medalists, I took graduate-level courses as an undergraduate, and with a PIBIC scholarship I worked on statistical models for ranking clubs and players in Brazilian football. I have been a teaching assistant at FGV EMAp since 2023. I am originally from Arapiraca, Alagoas, where I studied in public schools and won medals three times in the Brazilian Public School Mathematics Olympiad (OBMEP).
+I earned my B.Sc. in Applied Mathematics at FGV EMAp (2021–2024) on an undergraduate scholarship. Through PICME, a national program for OBMEP medalists, I took graduate-level courses as an undergraduate, and with a PIBIC scholarship I worked on statistical models for ranking clubs and players in Brazilian football. I have been a teaching assistant at FGV EMAp since 2023. I was born in Arapiraca and grew up in Coité do Nóia, both in Alagoas, where I studied in public schools and won medals three times in the Brazilian Public School Mathematics Olympiad (OBMEP).
 
 Research interests
 ------

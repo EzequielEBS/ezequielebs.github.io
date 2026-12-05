@@ -2,6 +2,12 @@
    CUSTOM STYLES (publications list, research cards)
    ========================================================================== */
 
+.btn,
+.btn:hover,
+.page__content a.btn {
+  text-decoration: none !important;
+}
+
 .btn--small {
   padding: 0.25em 0.75em;
   font-size: $type-size-7;
