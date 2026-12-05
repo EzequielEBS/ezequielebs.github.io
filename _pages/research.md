@@ -13,7 +13,7 @@ My research is in Bayesian statistics, with a focus on how to borrow information
 ### Bayesian borrowing from multiple historical datasets via the power prior
 <span class="project-tag">Bayesian methodology</span>
 
-Theory and computation for the normalised power prior (NPP) when several historical datasets are available, including sequential (NPP-SEQ) formulations, conjugate results and efficient Stan implementations.
+Theory and Stan implementations of the normalized power prior for multiple and sequential historical datasets, with conjugate derivations and simulation studies. Manuscript in preparation, targeting *Bayesian Analysis*.
 
 [<i class="fab fa-github"></i> Code](https://github.com/EzequielEBS/onpp-analysis){: .btn .btn--small .btn--inverse}
 </div>
@@ -22,16 +22,25 @@ Theory and computation for the normalised power prior (NPP) when several histori
 ### Principled Bayesian dynamic borrowing via information matching
 <span class="project-tag">Bayesian methodology</span>
 
-A principled way to choose how much information to borrow from historical data, by matching the information the historical prior contributes. Manuscript in preparation with Y. Oliveira, J. G. Ibrahim and L. M. Carvalho.
+A principled dynamic borrowing method that calibrates how much historical information is borrowed via adaptive methods. Joint first-author work with Y. Oliveira, J. G. Ibrahim, I. Manolopoulou and L. M. Carvalho.
 
 [<i class="fab fa-github"></i> Code](https://github.com/EzequielEBS/pp_predictive){: .btn .btn--small .btn--inverse}
+</div>
+
+<div class="project-card" markdown="1">
+### Variational approximations for the normalised power prior
+<span class="project-tag">Bayesian computation</span>
+
+Variational approximations for the normalised power prior, with Y. Oliveira, X. Chen, D. Mesquita, J. G. Ibrahim and L. M. Carvalho. Manuscript in preparation, targeting *Biometrika*.
+
+[<i class="fab fa-github"></i> Code](https://github.com/yure-sdo/variational_npp){: .btn .btn--small .btn--inverse}
 </div>
 
 <div class="project-card" markdown="1">
 ### Bayesian dynamic borrowing & hdbayes
 <span class="project-tag">Software · Tutorial</span>
 
-A hands-on tutorial on dynamic borrowing priors (NPP, hierarchical models, commensurate prior, LEAP, PSIPP) built on the **hdbayes** R package, with clinical trial examples in logistic regression and survival analysis.
+A Tutorial in Biostatistics on dynamic borrowing priors (NPP, hierarchical models, commensurate prior, LEAP, PSIPP) built on the **hdbayes** R package, applied to historical clinical trial data in logistic regression and survival analysis.
 
 [<i class="fas fa-file-lines"></i> Preprint](https://arxiv.org/abs/2609.13976){: .btn .btn--small .btn--inverse}
 [<i class="fab fa-github"></i> Tutorial code](https://github.com/EzequielEBS/hdbayes-tutorial){: .btn .btn--small .btn--inverse}
@@ -42,7 +51,7 @@ A hands-on tutorial on dynamic borrowing priors (NPP, hierarchical models, comme
 ### Forecasting arboviruses in Brazil (Mosqlimate)
 <span class="project-tag">Epidemiological forecasting</span>
 
-Probabilistic forecasts of dengue and chikungunya cases across Brazilian states for the Mosqlimate platform and the IMDC dengue forecasting sprint: SARIMAX models with climate covariates (ENSO, IOD, PDO), fold-aware PCA and model selection by the weighted interval score.
+I lead FGV EMAp's Epidematicos team, producing dengue and chikungunya forecasts across Brazilian states for the 3rd Infodengue–Mosqlimate Dengue Challenge (IMDC): SARIMAX models with climate covariates (ENSO, IOD, PDO), fold-aware PCA and model selection by the weighted interval score.
 
 [<i class="fas fa-globe"></i> Mosqlimate](https://mosqlimate.org){: .btn .btn--small .btn--inverse}
 [<i class="fab fa-github"></i> Code](https://github.com/EzequielEBS/3rd_imdc_emap_epidematicos){: .btn .btn--small .btn--inverse}
@@ -52,7 +61,7 @@ Probabilistic forecasts of dengue and chikungunya cases across Brazilian states 
 ### World Cup 2026 forecasts
 <span class="project-tag">Sports analytics</span>
 
-Match and tournament probabilities for the 2026 FIFA World Cup using a Dixon–Coles model, Monte Carlo simulation, and optimal score picks for betting-pool scoring rules.
+I led a team building Poisson models and Monte Carlo simulations to forecast 2026 FIFA World Cup match scores and qualification probabilities.
 
 [<i class="fas fa-futbol"></i> Project page](https://copa-com-dados.github.io/copa-com-dados/){: .btn .btn--small .btn--inverse}
 </div>

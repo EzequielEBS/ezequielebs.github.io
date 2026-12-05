@@ -88,10 +88,10 @@ publication_category:
     title: 'Journal Articles'
   preprints:
     title: 'Preprints'
+  inprep:
+    title: 'Manuscripts in Preparation'
   conferences:
     title: 'Conference Proceedings'
-  inprep:
-    title: 'Work in Progress'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews
