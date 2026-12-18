@@ -22,6 +22,7 @@ Research interests
 
 News
 ------
+* **Dec 2026:** Our preprint [*Variational approximations for the normalised power prior*](https://arxiv.org/abs/2612.27417) is on arXiv.
 * **2026:** Honorable Mention, Poster Award at *FGV EMAp 15 Years: Multidisciplinarity in Mathematics and Data Science*, for our poster on borrowing from multiple historical datasets via the power prior.
 * **Sep 2026:** Our tutorial [*From priors to performance: enhancing statistical efficiency with Bayesian dynamic borrowing*](https://arxiv.org/abs/2609.13976) is on arXiv.
 * **Feb 2026:** [*Principled and Modern Bayesian Analysis with the Normalised Power Prior*](https://proceedings.sbmac.org.br/sbmac/article/view/5190) was published in the CNMAC 2025 proceedings.

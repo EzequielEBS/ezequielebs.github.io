@@ -31,8 +31,9 @@ A principled dynamic borrowing method that calibrates how much historical inform
 ### Variational approximations for the normalised power prior
 <span class="project-tag">Bayesian computation</span>
 
-Variational approximations for the normalised power prior, with Y. Oliveira, X. Chen, D. Mesquita, J. G. Ibrahim and L. M. Carvalho. Manuscript in preparation, targeting *Biometrika*.
+Variational approximations for the normalised power prior, with Y. Oliveira, X. Chen, D. Mesquita, J. G. Ibrahim and L. M. Carvalho. Preprint on arXiv.
 
+[<i class="fas fa-file-lines"></i> Preprint](https://arxiv.org/abs/2612.27417){: .btn .btn--small .btn--inverse}
 [<i class="fab fa-github"></i> Code](https://github.com/yure-sdo/variational_npp){: .btn .btn--small .btn--inverse}
 </div>
 
