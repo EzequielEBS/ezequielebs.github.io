@@ -78,7 +78,7 @@ Honors and awards
 * Poster Award (Honorable Mention) – FGV EMAp 15 Years, 2026
 * Undergraduate Scholarship – FGV EMAp, 2021 – 2024
 * PICME Scholarship (graduate coursework for OBMEP medalists) – FGV EMAp, 2021 – 2023
-* Bronze Medal (2019) and Silver Medals (2017, 2018) – Brazilian Public School Mathematics Olympiad (OBMEP)
+* Silver Medal (2019) and Bronze Medals (2017, 2018) – Brazilian Public School Mathematics Olympiad (OBMEP)
 
 Skills
 ======
